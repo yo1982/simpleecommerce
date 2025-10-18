@@ -1,0 +1,5 @@
+{
+  "name": "React E-Commerce Showcase",
+  "description": "A simple, visually appealing e-commerce website built with React and Tailwind CSS. It features home, about, offers, and products pages to demonstrate a clean UI/UX for online retail.",
+  "requestFramePermissions": []
+}
